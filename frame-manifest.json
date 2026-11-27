@@ -1,0 +1,32 @@
+{
+  "style_lock": "2D game sprite, top-down three-quarter view of a compact neon hover bumper pod, teardrop polished chrome hull with a glowing cyan rim ring, twin rear thruster nacelles, one domed cockpit with a stylized helmeted driver, a short pennant mast at the rear, fixed silhouette and fixed proportions across all frames, deep indigo shadow side and cyan-magenta rim light, detailed painted metal and holographic decals, centered object on flat even cyan #00FFFF backdrop, no cast shadow on backdrop, no text, no watermark",
+  "negative": "no geometric primitive assembly, no plain line art, no photorealism drift, no extra parts, no duplicated thrusters, no swapped left-right thrusters, no floating pennant, no wheels, no soccer ball texture, no solid color background",
+  "canvas": "256,256",
+  "baseline": 16,
+  "actions": [
+    { "name": "poda_idle", "frames": 6, "cycle": "idle",
+      "poses": ["hovering level, thrusters dim", "hovering 2px higher, thrusters glow faint", "hovering 3px higher, rim light pulses", "hovering 2px higher, thrusters glow faint", "hovering level, thrusters dim", "hovering 1px lower, rim light steady"] },
+    { "name": "poda_drive", "frames": 8, "cycle": "run",
+      "poses": ["nose dipping, thruster flare small", "nose level, flare growing", "nose level, flare bright", "nose rising slightly, flare bright", "nose level, flare peak with short trail", "nose level, flare fading", "nose dipping, flare dim", "neutral hover, flare off"] },
+    { "name": "poda_turn", "frames": 6, "cycle": "jump",
+      "poses": ["banking left 4 degrees", "banking left 10 degrees", "banking left 16 degrees", "banking right 16 degrees", "banking right 10 degrees", "banking right 4 degrees"] },
+    { "name": "poda_bump", "frames": 6, "cycle": "hurt",
+      "poses": ["normal hull", "front bumper compressed 12 percent", "hull squashed 18 percent, rim flash", "hull squashed 10 percent, rim flash fading", "hull rebounding past neutral 6 percent", "normal hull"] },
+    { "name": "poda_stun", "frames": 5, "cycle": "death",
+      "poses": ["tilted 8 degrees, sparks at rim", "tilted 16 degrees, eyes dazed", "tilted 22 degrees, rim flicker", "tilted 12 degrees, recovering", "level, rim steady"] },
+    { "name": "poda_victory", "frames": 6, "cycle": "victory",
+      "poses": ["pennant raised, rim glow", "hovering high, pennant waving left", "hovering higher, pennant waving right", "hovering high, rim flare", "pennant raised, confetti motes", "neutral hover, pennant centered"] },
+    { "name": "podb_idle", "frames": 6, "cycle": "idle",
+      "poses": ["hovering level, thrusters dim", "hovering 2px higher, thrusters glow faint", "hovering 3px higher, rim light pulses", "hovering 2px higher, thrusters glow faint", "hovering level, thrusters dim", "hovering 1px lower, rim light steady"] },
+    { "name": "podb_drive", "frames": 8, "cycle": "run",
+      "poses": ["nose dipping, thruster flare small", "nose level, flare growing", "nose level, flare bright", "nose rising slightly, flare bright", "nose level, flare peak with short trail", "nose level, flare fading", "nose dipping, flare dim", "neutral hover, flare off"] },
+    { "name": "podb_turn", "frames": 6, "cycle": "jump",
+      "poses": ["banking left 4 degrees", "banking left 10 degrees", "banking left 16 degrees", "banking right 16 degrees", "banking right 10 degrees", "banking right 4 degrees"] },
+    { "name": "podb_bump", "frames": 6, "cycle": "hurt",
+      "poses": ["normal hull", "front bumper compressed 12 percent", "hull squashed 18 percent, rim flash", "hull squashed 10 percent, rim flash fading", "hull rebounding past neutral 6 percent", "normal hull"] },
+    { "name": "podb_stun", "frames": 5, "cycle": "death",
+      "poses": ["tilted 8 degrees, sparks at rim", "tilted 16 degrees, eyes dazed", "tilted 22 degrees, rim flicker", "tilted 12 degrees, recovering", "level, rim steady"] },
+    { "name": "podb_victory", "frames": 6, "cycle": "victory",
+      "poses": ["pennant raised, rim glow", "hovering high, pennant waving left", "hovering higher, pennant waving right", "hovering high, rim flare", "pennant raised, confetti motes", "neutral hover, pennant centered"] }
+  ]
+}

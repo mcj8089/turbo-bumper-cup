@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Turbo Bumper Cup · Neon Hover Arena</title>
+<meta name="description" content="Ram the energy core into the rival gate in a neon hover-bumper arena. Two players or versus CPU, 24 cup stages, free at pipygames.com.">
+<meta name="robots" content="index,follow">
+
+<!-- 安全加固：限制脚本来源、禁止插件对象、锁 base；线上建议由服务端再下发 frame-ancestors -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://pipygames.com 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://pipygames.com; object-src 'none'; base-uri 'self'">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<!-- Phaser 引擎：技能内置副本的逐字拷贝（UMD，SHA256 锁定）。
+     必须用普通 <script> 同步加载且排在 ES Module 之前，模块内取 window.Phaser；
+     UMD 没有 ESM 默认导出，禁止 import / importmap 映射。 -->
+<script src="./lib/phaser.4.2.1.min.js"></script>
+
+<!-- 平台 SDK：唯一线上依赖，加载失败时业务层自动降级为本地模拟广告，不白屏 -->
+<script src="https://pipygames.com/sdk/pipysdk.min.js" data-app-id="turbo-bumper-cup"></script>
+
+<!-- OG / Twitter Card -->
+<meta property="og:title" content="Turbo Bumper Cup">
+<meta property="og:description" content="Neon hover pods, one glowing energy core, two gates. Play free at pipygames.com.">
+<meta property="og:image" content="https://pipygames.com/games/turbo-bumper-cup/poster.jpg">
+<meta property="og:url" content="https://pipygames.com/games/turbo-bumper-cup">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Turbo Bumper Cup">
+<meta name="twitter:description" content="Neon hover pods, one glowing energy core, two gates. Play free at pipygames.com.">
+<meta name="twitter:image" content="https://pipygames.com/games/turbo-bumper-cup/poster.jpg">
+
+<link rel="icon" href="./favicon.png">
+<link rel="stylesheet" href="./styles.css">
+<!-- importmap 只留给纯 ESM 依赖；Phaser 是 UMD，已由上面的 <script> 注入全局 -->
+<script type="importmap">
+{
+  "imports": {}
+}
+</script>
+</head>
+<body>
+<!-- 开屏加载：logo + 旋转环 + 呼吸光斑 + 真实资源进度（禁止静态进度条） -->
+<div id="loading-screen">
+  <div class="loader-logo">pipygames.com</div>
+  <div class="loader-ring"><span></span><span></span><span></span></div>
+  <div class="loader-orbit"></div>
+  <div class="loader-pct" id="loader-pct">0%</div>
+  <div class="loader-hint" data-i18n="ui.loadingHint">Spinning up the hover pods</div>
+</div>
+
+<!-- 竖屏遮罩：横屏游戏，禁止 9:16 竖屏 -->
+<div id="rotate-hint"><p data-i18n="ui.rotate">Rotate your device to landscape</p></div>
+
+<div id="game-root"></div>
+
+<script type="module">
+import './config/domains.config.js';
+import './config/locales.js';
+import './config/game.config.js';
+import './config/levels.js';
+import './src/main.js';
+</script>
+</body>
+</html>
